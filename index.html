@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>Photography Portfolio</h1>
+    <p>A collection of moments captured around the world.</p>
+  </header>
+
+  <main>
+    <div class="filter-container">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="nature">Nature</button>
+      <button class="filter-btn" data-filter="travel">Travel</button>
+      <button class="filter-btn" data-filter="animals">Animals</button>
+      <button class="filter-btn" data-filter="city">City</button>
+    </div>
+
+    <div class="gallery-grid">
+      <!-- Image Cards -->
+      <div class="gallery-item" data-category="nature">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=80" alt="Misty mountains at dawn">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">Misty Mountains</div>
+      </div>
+      
+      <div class="gallery-item" data-category="city">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1449844908441-8829872d2607?auto=format&fit=crop&w=800&q=80" alt="Cityscape at night">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">Urban Lights</div>
+      </div>
+
+      <div class="gallery-item" data-category="travel">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=800&q=80" alt="Vintage map and compass">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">The Journey</div>
+      </div>
+
+      <div class="gallery-item" data-category="animals">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=800&q=80" alt="Lion resting in savanna">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">King of Savanna</div>
+      </div>
+
+      <div class="gallery-item" data-category="nature">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=80" alt="Deep green forest path">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">Forest Path</div>
+      </div>
+
+      <div class="gallery-item" data-category="city">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80" alt="Modern architecture building">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">Modern Facade</div>
+      </div>
+
+      <div class="gallery-item" data-category="animals">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1456926631375-92c8ce872def?auto=format&fit=crop&w=800&q=80" alt="Leopard walking">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">Stealth</div>
+      </div>
+
+      <div class="gallery-item" data-category="travel">
+        <div class="image-wrapper">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80" alt="Person looking at lake and mountains">
+          <div class="overlay"></div>
+        </div>
+        <div class="caption">Wanderlust</div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" aria-label="Close lightbox">&times;</button>
+      <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+      <img src="" alt="" class="lightbox-image">
+      <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+      <div class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
